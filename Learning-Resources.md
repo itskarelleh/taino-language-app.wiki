@@ -1,5 +1,5 @@
-# Learning Resources
 Some resources that we've found helpful in learning about the technologies used in this project.
+
 ## Frontend
 
 Using React Native and Expo
