@@ -4,16 +4,17 @@ Some resources that we've found helpful in learning about the technologies used 
 
 Using React Native and Expo
 You want to use the React Native docs for learning the syntax and concepts of React Native.
-But when it comes to things like app router, and setup, you'll want to look at Expo docs.
+But you'll want to look at Expo docs when it comes to things like app router and setup.
 
 Expo Docs: https://docs.expo.dev/
+
 React Native Docs: https://reactnative.dev/docs/getting-started
 
 React Native Elements: https://reactnativeelements.com/docs/
 
 ## Backend
 
-NestJS may seem intimidating at first, but it's just a framework for NodeJS. If you've done any type of OOP programming, you'll find it quite easy to pick up.
+NestJS may seem daunting to learn at first, but it's just a framework for NodeJS. If you've done any type of OOP programming, you'll find it quite easy to pick up.
 
 NestJS Docs: https://docs.nestjs.com/
 
