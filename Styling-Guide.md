@@ -1,7 +1,7 @@
 # Styling Guide
 
 ## Overview
-This guide explains the styling patterns and best practices used in the React Native + Expo app.
+This guide explains the styling patterns and best practices used in the frontend.
 
 ## Table of Contents
 1. StyleSheet Basics
@@ -142,7 +142,6 @@ Standard button styling:
     backgroundColor: Colors.primary,
     borderRadius: 8,
     paddingVertical: 16,
-
     marginVertical: 10,
   },
   signUpButtonText: {
