@@ -1,5 +1,5 @@
 # React Native is to Expo as React.js is to Next.js
-- It takes development with React to the next level and allows for optimization
+You're still using React Native to build the components but Expo is the framework that takes the development of React Native apps to the next level
    - Ex: Instead of using the Image component from react-native, use the Image component from the expo-image dependency instead just like in Next.js when you use 'next/image' instead of regular <img /> elements.
 
 # Framework vs Stylesheets: That's your choice
