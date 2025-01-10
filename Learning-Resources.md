@@ -14,11 +14,11 @@ React Native Elements: https://reactnativeelements.com/docs/
 
 ## Backend
 
-NestJS may seem daunting to learn at first, but it's just a framework for NodeJS. If you've done any type of OOP programming, you'll find it quite easy to pick up.
+NestJS may seem daunting to learn at first, but it's just a framework for NodeJS. 
 
 NestJS Docs: https://docs.nestjs.com/
 
-Some useful commands that I've found helpful:
+You'll want to use the Nest CLI as creating controllers, services, and modules manually will lead to a mess. 
 
 ```bash
 # create a new controller
@@ -30,10 +30,3 @@ nest g service service-name
 # create a new module
 nest g module module-name
 ```
-
-## Testing
-Unit testing for both the front end and back end is done with Jest.
-
-Jest: https://jestjs.io/docs/getting-started
-
-## Deployment (WIP)
