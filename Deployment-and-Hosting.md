@@ -21,5 +21,7 @@ netlify deploy
 ```
 
 ## Backend
-The backend has been deployed to Render. The following screenshot shows the current settings to ensure CI/CD is working:
+The backend has been deployed to Render. 
+
+The following screenshot shows the current settings to ensure CI/CD is working:
 <img width="1680" alt="Screenshot 2025-01-10 at 9 04 24 AM" src="https://github.com/user-attachments/assets/b95a8784-2fea-4675-ac1e-0e7e669c2c76" />
